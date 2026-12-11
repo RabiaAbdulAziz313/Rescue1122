@@ -75,7 +75,7 @@ The following features are planned but are not yet implemented:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git clone https://github.com/RabiaAbdulAziz313/Rescue1122.git
 ```
 
 ### Step 2: Navigate to the Project
