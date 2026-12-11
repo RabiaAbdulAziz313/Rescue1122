@@ -1,0 +1,10 @@
+{
+  "name": "Rescue 1122 Emergency Response",
+  "short_name": "Rescue 1122",
+  "description": "Offline-first emergency alert application",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#101b2d",
+  "icons": []
+}
